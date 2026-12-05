@@ -1856,5 +1856,12 @@
     "addresses": [],
     "tags": ["2Miners"],
     "link": "https://2miners.com"
+  },
+  {
+    "id": 174,
+    "name": "SoloFury",
+    "addresses": [],
+    "tags": ["SoloFury"],
+    "link": "https://solofury.com"
   }
 ]
